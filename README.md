@@ -2,7 +2,7 @@
 
 **EduBoard Studio** is a fast, offline-first interactive teaching, geometry, and STEM whiteboard built for live classrooms, hybrid teaching, and lesson recording.
 
-![EduBoard Studio Logo](src/main/resources/icons/eduboard.png)
+<img src="docs/eduboard.png" alt="EduBoard Studio Logo" width="110" />
 
 ---
 
