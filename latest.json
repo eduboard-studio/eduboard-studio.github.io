@@ -1,0 +1,14 @@
+{
+  "stable": {
+    "version": "1.0.0",
+    "releaseDate": "2026-12-30",
+    "notes": "Initial v1.0.0 release of EduBoard Studio with interactive geometry instruments, 11 subject add-on packs, PDF import/export, and MP4 lesson recording.",
+    "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio/releases"
+  },
+  "beta": {
+    "version": "1.0.0",
+    "releaseDate": "2026-12-30",
+    "notes": "Current v1.0.0 release.",
+    "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio/releases"
+  }
+}
