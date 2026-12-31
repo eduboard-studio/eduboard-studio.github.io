@@ -170,6 +170,12 @@
             <a class="btn btn-white" id="dlBtn" href="#" data-i18n="cta_download">Download v1.0.1</a>
             <a class="btn btn-outline" href="viewer.html?doc=GETTING_STARTED.md" data-i18n="cta_guide">Getting Started Guide</a>
         </div>
+        <div style="margin-top: 14px; font-size: 0.9rem; color: var(--muted);">
+            <span data-i18n="direct_dl">Direct v1.0.1 installers:</span>
+            <a id="dlWin" href="#" style="margin: 0 8px; font-weight: 600;">Windows (.exe)</a> •
+            <a id="dlMac" href="#" style="margin: 0 8px; font-weight: 600;">macOS (.dmg)</a> •
+            <a id="dlDeb" href="#" style="margin: 0 8px; font-weight: 600;">Ubuntu / Debian (.deb)</a>
+        </div>
     </div>
 </div>
 
@@ -275,6 +281,11 @@
 <script>
     document.getElementById('dlBtn').href = 'https://' + 'github.com' + '/eduboard-studio/eduboard-studio.github.io/releases';
 
+    const relBase = 'https://' + 'github.com' + '/eduboard-studio/eduboard-studio.github.io/releases/download/v1.0.1/';
+    document.getElementById('dlWin').href = relBase + 'EduBoard.Studio-1.0.1.exe';
+    document.getElementById('dlMac').href = relBase + 'EduBoard.Studio-1.0.1.dmg';
+    document.getElementById('dlDeb').href = relBase + 'eduboard-studio_1.0.1_amd64.deb';
+
     document.getElementById('contactForm').addEventListener('submit', async function(e) {
         e.preventDefault();
         const formData = new FormData(this);
@@ -342,6 +353,7 @@
             p2_price: "9 DT / mois • $5 / mois",
             p2_annual: "ou 79 DT / an • $49 / an (-25 %)",
             p2_b3: "Activation cryptographique 100 % hors-ligne (1, 3, 6 ou 12 mois)",
+            direct_dl: "Téléchargement direct v1.0.1 :"
         },
         ar: {
             nav_features: "المميزات", nav_plugins: "الإضافات التعليمية", nav_plans: "الخطط", nav_docs: "الدليل", nav_contact: "اتصل بنا",
@@ -375,6 +387,7 @@
             p2_price: "9 د.ت / شهرياً • $5 / شهرياً",
             p2_annual: "أو 79 د.ت / سنوياً • $49 / سنوياً (وفّر 25%)",
             p2_b3: "تفعيل رقمي مشفّر 100% بدون إنترنت (1، 3، 6، أو 12 شهراً)",
+            direct_dl: "تحميل مباشر للإصدار v1.0.1:"
 
         }
     };
