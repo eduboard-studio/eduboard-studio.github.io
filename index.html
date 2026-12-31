@@ -336,15 +336,13 @@
             pl2_t: "⚡ Physique, Chimie & Biologie", pl2_d: "Schémas électriques, forces, tableau périodique, molécules, verrerie de laboratoire et anatomie cellulaire.",
             pl3_t: "⚙️ Dessin Technique, Informatique & Géographie", pl3_d: "Projections orthogonales ISO, vectorisation d'images, organigrammes, UML et cartes du monde interactives.",
             contact_name: "Votre nom / Établissement", contact_email: "Votre adresse e-mail", contact_msg: "Comment pouvons-nous vous aider ?",
-
-
         },
         ar: {
             nav_features: "المميزات", nav_plugins: "الإضافات التعليمية", nav_plans: "الخطط", nav_docs: "الدليل", nav_contact: "اتصل بنا",
-            hero_badge: "الإصدار 1.0.0 • سبورة تعليمية وهندسية تفاعلية بدون إنترنت",
+            hero_badge: "الإصدار 1.0.1 • سبورة تعليمية وهندسية تفاعلية بدون إنترنت",
             hero_title: "اشرح، ارسم، قِس وسجّل دروسك على سبورة لا نهائية",
             hero_sub: "مصممة للرياضيات والعلوم والرسم التقني والفصول الدراسية. تشمل أدوات هندسية دقيقة، 12 حزمة مواد تعليمية، استيراد وتصدير PDF، وتسجيل الدروس بصيغة MP4.",
-            cta_download: "تحميل الإصدار 1.0.0", cta_guide: "دليل البداية السريعة",
+            cta_download: "تحميل الإصدار 1.0.1", cta_guide: "دليل البداية السريعة",
             feat_title: "مصممة خصيصاً للمعلم والفصل الدراسي",
             feat_sub: "كل ما يحتاجه المعلم أثناء الشرح المباشر بسرعة وسلاسة تامة.",
             plug_title: "12 حزمة إضافات تعليمية متخصصة",
@@ -379,11 +377,11 @@
         translations.en[el.getAttribute('data-i18n-placeholder')] = el.placeholder;
     });
 
-    document.getElementById('langSelect').addEventListener('change', function() {
-        const lang = this.value;
+    function applyLanguage(lang) {
         document.documentElement.lang = lang;
         document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
         const dict = translations[lang] || translations.en;
+
         document.querySelectorAll('[data-i18n]').forEach(el => {
             const k = el.getAttribute('data-i18n');
             if (dict[k]) el.textContent = dict[k];
@@ -393,7 +391,19 @@
             const k = el.getAttribute('data-i18n-placeholder');
             if (dict[k]) el.placeholder = dict[k];
         });
+
+        localStorage.setItem('eduboard_lang', lang);
+    }
+
+    const langSelect = document.getElementById('langSelect');
+    langSelect.addEventListener('change', function() {
+        applyLanguage(this.value);
     });
+
+    const savedLang = localStorage.getItem('eduboard_lang') || 'en';
+    langSelect.value = savedLang;
+    applyLanguage(savedLang);
+
 </script>
 </body>
 </html>
