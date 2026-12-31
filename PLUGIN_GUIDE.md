@@ -16,7 +16,7 @@ Then open **Add-ons → Manage Plugins → Rescan** inside EduBoard Studio (no a
 
 ## 2. Maven Project Setup
 
-Create a standard Java 21+ (Java 25 recommended)** Maven project with `eduboard-studio` as a `provided` dependency:
+Create a standard **Java 21+ (Java 25 recommended)** Maven project with `eduboard-studio` as a `provided` dependency:
 
 ```xml
 <dependencies>
