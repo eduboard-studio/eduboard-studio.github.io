@@ -23,7 +23,7 @@ Create a standard **Java 21+ (Java 25 recommended)** Maven project with `eduboar
     <dependency>
         <groupId>io.eduboard</groupId>
         <artifactId>eduboard-studio</artifactId>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
