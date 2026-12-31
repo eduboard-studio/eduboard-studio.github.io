@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.0",
-    "releaseDate": "2026-12-30",
-    "notes": "Initial v1.0.0 release of EduBoard Studio with interactive geometry instruments, 11 subject add-on packs, PDF import/export, and MP4 lesson recording.",
+    "version": "1.0.1",
+    "releaseDate": "2026-12-31",
+    "notes": "Fixed double-click inline text editing on closed freehand shapes, enabled font size adjustment for sticky notes and shape/connector labels, and improved Ubuntu Wayland popup menu stability.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   },
   "beta": {
-    "version": "1.0.0",
-    "releaseDate": "2026-12-30",
-    "notes": "Current v1.0.0 release.",
+    "version": "1.0.1",
+    "releaseDate": "2026-12-31",
+    "notes": "Fixed double-click inline text editing on closed freehand shapes, enabled font size adjustment for sticky notes and shape/connector labels, and improved Ubuntu Wayland popup menu stability.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   }
 }
