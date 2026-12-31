@@ -28,7 +28,7 @@ Welcome to **EduBoard Studio** — an interactive teaching, geometry, and STEM w
 ## 2. Managing Slides & Lessons
 
 * **Slide Navigator (Left Sidebar)**: Add new slides, duplicate slides, reorder slides, or switch between slides during class.
-* **Save & Open Lessons (`.edub`)**: Save your entire multi-slide presentation (including vector ink, shapes, tables, and embedded images) to a single `.edub` file (`Ctrl+S`).
+* **Save & Open Lessons (`.json`)**: Save your entire multi-slide presentation (including vector ink, shapes, tables, and embedded images) to a single `.json` file (`Ctrl+S`).
 * **Import & Export**:
   * **Import PDF (`Ctrl+I`)**: Turn any PDF worksheet or textbook pages into editable slides.
   * **Export PDF / PNG / SVG**: Export your annotated lesson for students after class.
