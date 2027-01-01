@@ -73,23 +73,24 @@ public class HelloClassroomPlugin implements EduBoardPlugin {
 }
 ```
 
-### Optional Per-Tool Metadata & Tiers
+### Optional Per-Tool Metadata
 
-If your add-on pack provides multiple tools, you can customize each tool's sub-category, description, and tier (`FREE` vs. `PRO`) either by overriding the default methods on `EduBoardPlugin`:
+If your add-on pack provides multiple tools, you can customize each tool's sub-category and individual description either by overriding the default methods on `EduBoardPlugin`:
 
 ```java
 default String getSubCategory(int toolIndex) { return ""; }
 default String getToolDescription(int toolIndex) { return getDescription(); }
-default Tier getToolTier(int toolIndex) { return getRequiredTier(); }
 ```
 
 Or by attaching client properties directly to each `JMenuItem` inside `createMenuItems(PluginContext context)`:
 
 ```java
-item.putClientProperty("subCategory", "Circuits");
-item.putClientProperty("toolDescription", "Stamp a grouped resistor symbol onto the active slide.");
-item.putClientProperty("toolTier", Tier.FREE); // or Tier.PRO
+item.putClientProperty("subCategory", "Quick Stamps");
+item.putClientProperty("toolDescription", "Stamp a welcome banner onto the active slide.");
 ```
+
+*(Note: All public community add-ons listed in the Marketplace must use `Tier.FREE`.)*
+
 
 ---
 
