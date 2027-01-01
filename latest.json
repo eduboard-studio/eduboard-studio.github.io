@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.1",
-    "releaseDate": "2026-12-31",
-    "notes": "Fixed double-click inline text editing on closed freehand shapes, enabled font size adjustment for sticky notes and shape/connector labels, and improved Ubuntu Wayland popup menu stability.",
+    "version": "1.0.2",
+    "releaseDate": "2027-01-01",
+    "notes": "Bundled all 12 built-in STEM, CAD, Language, and QR Camera subject add-on packs directly inside the Windows, macOS, and Linux installers so every toolkit is ready out of the box.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   },
   "beta": {
-    "version": "1.0.1",
-    "releaseDate": "2026-12-31",
-    "notes": "Fixed double-click inline text editing on closed freehand shapes, enabled font size adjustment for sticky notes and shape/connector labels, and improved Ubuntu Wayland popup menu stability.",
+    "version": "1.0.2",
+    "releaseDate": "2027-01-01",
+    "notes": "Bundled all 12 built-in STEM, CAD, Language, and QR Camera subject add-on packs directly inside the Windows, macOS, and Linux installers so every toolkit is ready out of the box.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   }
 }
