@@ -73,6 +73,24 @@ public class HelloClassroomPlugin implements EduBoardPlugin {
 }
 ```
 
+### Optional Per-Tool Metadata & Tiers
+
+If your add-on pack provides multiple tools, you can customize each tool's sub-category, description, and tier (`FREE` vs. `PRO`) either by overriding the default methods on `EduBoardPlugin`:
+
+```java
+default String getSubCategory(int toolIndex) { return ""; }
+default String getToolDescription(int toolIndex) { return getDescription(); }
+default Tier getToolTier(int toolIndex) { return getRequiredTier(); }
+```
+
+Or by attaching client properties directly to each `JMenuItem` inside `createMenuItems(PluginContext context)`:
+
+```java
+item.putClientProperty("subCategory", "Circuits");
+item.putClientProperty("toolDescription", "Stamp a grouped resistor symbol onto the active slide.");
+item.putClientProperty("toolTier", Tier.FREE); // or Tier.PRO
+```
+
 ---
 
 ## 4. Registering the Service Provider
@@ -95,3 +113,15 @@ com.example.myplugin.HelloClassroomPlugin
 * `context.removeElementFromCurrentFrame(BoardElement)` — Removes an element from the active slide.
 * `context.getSelectedElements()` — Inspects elements currently selected on the canvas.
 * `context.repaintCanvas()` — Refreshes the canvas immediately.
+
+---
+
+## 6. Publishing to the Community Add-ons Marketplace
+
+To share a free (`Tier.FREE`) add-on directly inside EduBoard Studio's **Manage Add-ons → Marketplace** tab:
+
+1. Clone or copy [`starter-template/`](https://github.com/eduboard-studio/eduboard-studio-community-addons/tree/main/starter-template) from the **eduboard-studio-community-addons** repository.
+2. Build your `.jar` (`mvn clean package`) and attach it to a GitHub Release.
+3. Open a Pull Request on [`eduboard-studio-community-addons`](https://github.com/eduboard-studio/eduboard-studio-community-addons) adding your add-on entry (`id`, `name`, `category`, `author`, `version`, `minAppVersion`, `"tier": "FREE"`, `description`, and `downloadUrl`) to `plugins-index.json`.
+
+
