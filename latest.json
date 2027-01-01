@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.1.1",
+    "version": "1.2.0",
     "releaseDate": "2027-01-01",
-    "notes": "Added per-tool Free and Pro tiers across all 13 subject packs, individual localized tool descriptions, color-coded tier filtering in the Add-ons Palette, and a TND/EUR/USD currency switcher on the website.",
+    "notes": "Added the Community Add-ons Marketplace with one-click remote installation, Installed/Enabled/Disabled management tabs, per-tool Free/Pro tiers across all 13 subject packs, and localized per-tool descriptions.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   },
   "beta": {
-    "version": "1.1.1",
+    "version": "1.2.0",
     "releaseDate": "2027-01-01",
-    "notes": "Added per-tool Free and Pro tiers across all 13 subject packs, individual localized tool descriptions, color-coded tier filtering in the Add-ons Palette, and a TND/EUR/USD currency switcher on the website.",
+    "notes": "Added the Community Add-ons Marketplace with one-click remote installation, Installed/Enabled/Disabled management tabs, per-tool Free/Pro tiers across all 13 subject packs, and localized per-tool descriptions.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   }
 }
