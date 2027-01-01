@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "releaseDate": "2027-01-01",
-    "notes": "Bundled all 12 built-in STEM, CAD, Language, and QR Camera subject add-on packs directly inside the Windows, macOS, and Linux installers so every toolkit is ready out of the box.",
+    "notes": "Added automatic background update notifications on startup when a newer version is available, plus improved bundled subject pack loading across Windows, macOS, and Linux.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   },
   "beta": {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "releaseDate": "2027-01-01",
-    "notes": "Bundled all 12 built-in STEM, CAD, Language, and QR Camera subject add-on packs directly inside the Windows, macOS, and Linux installers so every toolkit is ready out of the box.",
+    "notes": "Added automatic background update notifications on startup when a newer version is available, plus improved bundled subject pack loading across Windows, macOS, and Linux.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   }
 }
