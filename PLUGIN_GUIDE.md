@@ -23,7 +23,7 @@ Create a standard **Java 21+ (Java 25 recommended)** Maven project with `eduboar
     <dependency>
         <groupId>io.eduboard</groupId>
         <artifactId>eduboard-studio</artifactId>
-        <version>1.1.0</version>
+        <version>1.1.1</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>
@@ -50,7 +50,7 @@ public class HelloClassroomPlugin implements EduBoardPlugin {
     @Override public String getId() { return "com.example.plugins.hello"; }
     @Override public String getName() { return "Hello Classroom Pack"; }
     @Override public String getSubjectCategory() { return "General"; }
-    @Override public String getVersion() { return "1.1.0"; }
+    @Override public String getVersion() { return "1.1.1"; }
     @Override public String getDescription() { return "Stamps a welcome banner onto the active slide."; }
     @Override public Tier getRequiredTier() { return Tier.FREE; }
 

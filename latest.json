@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "releaseDate": "2027-01-01",
-    "notes": "Added Free/Pro tier filtering and individual per-tool descriptions in the Add-ons Palette, upgraded the Electronics & Circuits pack with distinct component icons, and standardized all 13 subject add-ons as modular ServiceLoader bundles.",
+    "notes": "Added per-tool Free and Pro tiers across all 13 subject packs, individual localized tool descriptions, color-coded tier filtering in the Add-ons Palette, and a TND/EUR/USD currency switcher on the website.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   },
   "beta": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "releaseDate": "2027-01-01",
-    "notes": "Added Free/Pro tier filtering and individual per-tool descriptions in the Add-ons Palette, upgraded the Electronics & Circuits pack with distinct component icons, and standardized all 13 subject add-ons as modular ServiceLoader bundles.",
+    "notes": "Added per-tool Free and Pro tiers across all 13 subject packs, individual localized tool descriptions, color-coded tier filtering in the Add-ons Palette, and a TND/EUR/USD currency switcher on the website.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   }
 }
