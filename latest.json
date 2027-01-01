@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.0.3",
+    "version": "1.1.0",
     "releaseDate": "2027-01-01",
-    "notes": "Added automatic background update notifications on startup when a newer version is available, plus improved bundled subject pack loading across Windows, macOS, and Linux.",
+    "notes": "Added Free/Pro tier filtering and individual per-tool descriptions in the Add-ons Palette, upgraded the Electronics & Circuits pack with distinct component icons, and standardized all 13 subject add-ons as modular ServiceLoader bundles.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   },
   "beta": {
-    "version": "1.0.3",
+    "version": "1.1.0",
     "releaseDate": "2027-01-01",
-    "notes": "Added automatic background update notifications on startup when a newer version is available, plus improved bundled subject pack loading across Windows, macOS, and Linux.",
+    "notes": "Added Free/Pro tier filtering and individual per-tool descriptions in the Add-ons Palette, upgraded the Electronics & Circuits pack with distinct component icons, and standardized all 13 subject add-ons as modular ServiceLoader bundles.",
     "downloadUrl": "https://github.com/eduboard-studio/eduboard-studio.github.io/releases"
   }
 }
